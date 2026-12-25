@@ -1,7 +1,6 @@
 from rest_framework import serializers
 from .models import Recipe, RecipeRating
 
-
 class RecipeSerializer(serializers.ModelSerializer):
     class Meta:
         model = Recipe
