@@ -56,5 +56,5 @@ jobs:
           LLM_MODEL_NAME: ${{ vars.LLM_MODEL_NAME }}
           LLM_OPENAI_API_KEY: ${{ secrets.LLM_OPENAI_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
-        run: poetry run python agent.py
+        run: poetry run python agent.py $GITHUB_TOKEN $REPOSITORY $PR_NUMBER $LLM_OPENAI_API_KEY $LLM_BASE_URL
 
